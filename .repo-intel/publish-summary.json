@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/CP210x-USB-to-UART-Bridge-VCP-Drivers",
+    "generatedAt":  "2026-06-01T06:04:41.6252343Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  42906,
+    "maps":  [
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/origin/main",
+                     "commit":  "e23d5650010842ccd3432e6ffac768e1ac9d92ff",
+                     "path":  ".repo-intel/branches/remote-origin/main__e23d56500108/repo-map-full.json",
+                     "bytes":  39524
+                 }
+             ]
+}
